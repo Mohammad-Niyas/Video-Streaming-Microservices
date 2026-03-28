@@ -140,13 +140,3 @@ Each service requires specific environment variables. Here are the most critical
 | `PORT` | Public HTTP Port | `8080` (Gateway), `8081` (Stream) |
 
 ---
-
-## 🤝 Contributing
-
-1. Fork the project.
-2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`).
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`).
-4. Push to the Branch (`git checkout origin feature/AmazingFeature`).
-5. Open a Pull Request.
-
----
